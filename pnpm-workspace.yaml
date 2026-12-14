@@ -8,7 +8,7 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
 minimumReleaseAgeExclude:
-  - jsdom@30.0.0
+  - jsdom@30.0.0 || 31.3.0
   - '@aws-sdk/checksums@3.1000.21 || 3.1000.23 || 3.1000.24 || 3.1001.5 || 3.1002.2'
   - '@aws-sdk/client-s3@3.1096.0 || 3.1098.0 || 3.1099.0 || 3.1100.0 || 3.1112.0 || 3.1140.0 || 3.1155.0 || 3.1162.0'
   - '@aws-sdk/credential-provider-env@3.972.62 || 3.972.64 || 3.972.65 || 3.972.76 || 3.972.81'
@@ -45,7 +45,7 @@ minimumReleaseAgeExclude:
   - motion-dom@13.4.4 || 14.6.0
   - '@aws-sdk/types@3.975.0'
   - motion-utils@14.6.0
-  - '@hookform/resolvers@7.0.3'
+  - '@hookform/resolvers@7.0.3 || 7.0.16'
   - '@payloadcms/db-mongodb@3.93.0'
   - '@payloadcms/email-resend@3.93.0'
   - '@payloadcms/graphql@3.93.0'
@@ -61,3 +61,11 @@ minimumReleaseAgeExclude:
   - '@payloadcms/ui@3.93.0'
   - graphql@17.1.0
   - payload@3.93.0
+  - '@semantic-release/changelog@8.0.0'
+  - '@semantic-release/commit-analyzer@14.0.0'
+  - '@semantic-release/git@12.0.0'
+  - '@semantic-release/github@13.0.0'
+  - '@semantic-release/npm@14.0.0'
+  - '@semantic-release/release-notes-generator@15.0.1'
+  - prettier@3.10.3
+  - whatwg-url@17.3.2
